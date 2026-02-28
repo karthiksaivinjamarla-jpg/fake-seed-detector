@@ -1,0 +1,43 @@
+/* Custom Emerald Gradient Theme */
+body {
+    background: radial-gradient(circle at top right, #111827, #0f172a);
+}
+
+#drop-area {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#drop-area:hover {
+    background-color: rgba(16, 185, 129, 0.05);
+    border-color: #10b981;
+    transform: translateY(-2px);
+}
+
+/* Scanning Animation for the Analysis */
+.scanning {
+    position: relative;
+    overflow: hidden;
+}
+
+.scanning::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #10b981;
+    box-shadow: 0 0 15px #10b981;
+    animation: scan 2s linear infinite;
+}
+
+@keyframes scan {
+    0% { top: 0%; }
+    100% { top: 100%; }
+}
+
+/* Result Card Glassmorphism */
+#result-card {
+    backdrop-filter: blur(10px);
+    background-color: rgba(31, 41, 55, 0.7);
+}
